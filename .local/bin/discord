@@ -1,0 +1,4 @@
+sandbox=$HOME/.config/discord/app-*/chrome-sandbox
+sudo chown root:root $sandbox
+sudo chmod u=rwxs,go=rx $sandbox
+exec /usr/bin/discord --force-renderer-accessibility "$@"
